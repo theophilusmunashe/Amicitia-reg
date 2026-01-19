@@ -35,7 +35,7 @@ export async function POST(request: NextRequest) {
     // Send email
     await transporter.sendMail({
       from: process.env.EMAIL_USER,
-      to: "ophilusmunashe694@gmail.com",
+      to: "theophilusmunashe694@gmail.com",
       subject: "New Registration - Amicitia Tax Workshop",
       text: emailContent,
     })

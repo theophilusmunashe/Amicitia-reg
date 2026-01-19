@@ -1,4 +1,6 @@
 import { WaitlistForm } from "@/components/waitlist-form"
+import { WorkshopSlideshow } from "@/components/workshop-slideshow"
+import { Footer } from "@/components/footer"
 import { MeshGradient } from "@paper-design/shaders-react"
 
 export default function Home() {
@@ -41,13 +43,17 @@ export default function Home() {
 
             {/* Waitlist form */}
             <WaitlistForm />
-
-            {/* Footer */}
-            <div className="pt-8 text-sm text-white/80 drop-shadow-lg font-body">
-            </div>
           </div>
         </main>
+
+        {/* Workshop Slideshow */}
+        <section className="relative z-10">
+          <WorkshopSlideshow />
+        </section>
       </div>
+
+      {/* Footer */}
+      <Footer />
     </div>
   )
 }
